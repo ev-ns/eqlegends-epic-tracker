@@ -1,0 +1,6 @@
+{
+  "name": "EQ Legends Epic Loot Tracker",
+  "description": "Track EverQuest Legends class epic quest loot drops across Classic and Kunark zones, filter by multiple classes, and parse character inventory files in memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

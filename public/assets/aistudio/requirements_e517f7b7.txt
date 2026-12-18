@@ -1,0 +1,31 @@
+Based on this collection of URLs, build me a JSON that identifies which items are "loot" items that are dropped from NPCs, what zone they are in, and what class they are for. I specifically want: Class, Zone, Mob, Item. As an example in the Warrior_Epic_Quest, the Warrior Class in Zone Dreadlands from the Mountain Gaint Patriarch drops a Giant Sized Monocle
+
+https://eqlwiki.com/Magician_Epic_Quest
+https://eqlwiki.com/Necromancer_Epic_Quest
+https://eqlwiki.com/Wizard_Epic_Quest
+https://eqlwiki.com/Cleric_Epic_Quest
+https://eqlwiki.com/Shaman_Epic_Quest
+https://eqlwiki.com/Druid_Epic_Quest
+https://eqlwiki.com/Bard_Epic_Quest
+https://eqlwiki.com/Ranger_Epic_Quest
+https://eqlwiki.com/Monk_Epic_Quest
+https://eqlwiki.com/Rogue_Epic_Quest
+https://eqlwiki.com/Warrior_Epic_Quest
+https://eqlwiki.com/Paladin_Epic_Quest
+https://eqlwiki.com/Shadow_Knight_Epic_Quest
+https://eqlwiki.com/Berserker_Epic_Quest
+https://eqlwiki.com/Enchanter_Epic_Quest
+
+Using this JSON, I want a simple, clean website that has 2 Tabs (Zone, Class)
+Zones as listed from - https://eqlwiki.com/Zones
+Unique Classes from the JSON
+
+With the Zone tab selected, there is a dropdown that lists all Classic and Kunark Zones pulled from: https://eqlwiki.com/Zones
+
+When the zone dropdown is selected, a table displays, with checkboxes, that lists all items that drop from that zone for an epic quest. It will tell you which class and which epic it is for.
+
+In the second tab, there is a class selector that lets you select a class and view the items required to loot for that epic quest as well as their location. Multiple Classes can be selected. Please add a clear delineation in the table for different class sections.
+
+Users are able to upload an inventory file for processing. An example of this file is attached. It will always be formatted this way. If a user uploads a file for processing, we are not storing anything; just parsing the data.
+
+The file contains item names that are part of a class epic quest. The table should auto populate with all classes that have items 

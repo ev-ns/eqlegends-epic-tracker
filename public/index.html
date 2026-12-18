@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EQ Legends Epic Loot Tracker</title>
+    <meta name="description" content="Track EverQuest Legends class epic quest loot drops across Classic and Kunark zones, filter by multiple classes, and parse character inventory files in memory." />
+    <meta property="og:title" content="EQ Legends Epic Loot Tracker" />
+    <meta property="og:description" content="Track EverQuest Legends class epic quest loot drops across Classic and Kunark zones, filter by multiple classes, and parse character inventory files in memory." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('eql_theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="top-bar">
+      <div class="top-bar-inner">
+        <a href="./" class="brand-wordmark">EQ Legends Epic Tracker</a>
+
+        <nav class="tab-nav" role="tablist" aria-label="Tracker views">
+          <button
+            type="button"
+            id="tab-btn-zone"
+            class="tab-link is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-zone"
+            data-tab="zone"
+          >
+            Zone
+          </button>
+          <button
+            type="button"
+            id="tab-btn-class"
+            class="tab-link"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-class"
+            data-tab="class"
+          >
+            Class
+          </button>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="btn-secondary"
+            aria-label="Switch to light mode"
+            aria-pressed="true"
+          >
+            <svg id="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg id="theme-icon-moon" class="hidden" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span id="theme-toggle-label">Light Mode</span>
+          </button>
+          <input
+            type="file"
+            id="inventory-file-input"
+            class="sr-only"
+            accept=".txt,text/plain"
+            aria-label="Upload EverQuest inventory file"
+          />
+          <button type="button" id="upload-btn" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <span>Upload Inventory</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="intro-row">
+        <div>
+          <h1 class="page-title">Epic Quest Loot Directory</h1>
+          <p class="page-subtitle">
+            Browse Classic and Kunark NPC loot drops across all 15 class epics, or parse an inventory export in memory with zero storage.
+          </p>
+        </div>
+      </section>
+
+      <div id="inventory-banner" class="inventory-banner hidden" role="status" aria-live="polite">
+        <div class="inventory-banner-info">
+          <strong id="inventory-banner-title">Inventory parsed</strong>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span id="inventory-banner-detail"></span>
+        </div>
+        <button type="button" id="clear-inventory-btn" class="btn-ghost">Clear Inventory</button>
+      </div>
+
+      <div id="error-banner" class="error-banner hidden" role="alert">
+        <span id="error-banner-text"></span>
+        <button type="button" id="dismiss-error-btn" class="btn-ghost">Dismiss</button>
+      </div>
+
+      <!-- TAB 1: ZONE VIEW -->
+      <section
+        id="panel-zone"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-btn-zone"
+      >
+        <div class="toolbar">
+          <div class="control-group">
+            <label for="zone-select" class="control-label">Select Zone (Classic &amp; Kunark)</label>
+            <div class="select-wrap">
+              <select id="zone-select" class="zone-select">
+                <option value="">Choose a zone...</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="zone-meta" class="toolbar-meta"></div>
+        </div>
+
+        <div id="zone-table-container" class="table-surface"></div>
+      </section>
+
+      <!-- TAB 2: CLASS VIEW -->
+      <section
+        id="panel-class"
+        class="tab-panel hidden"
+        role="tabpanel"
+        aria-labelledby="tab-btn-class"
+      >
+        <div class="class-toolbar">
+          <div class="class-toolbar-header">
+            <div class="control-label-row">
+              <span class="control-label">Select Classes</span>
+              <span class="meta-sep" aria-hidden="true">&middot;</span>
+              <span id="class-selection-summary" class="toolbar-meta">0 selected</span>
+            </div>
+            <div class="class-bulk-actions">
+              <button type="button" id="select-all-classes-btn" class="btn-secondary">Select All</button>
+              <button type="button" id="clear-classes-btn" class="btn-secondary">Clear Selection</button>
+              <button type="button" id="uncheck-all-btn" class="btn-secondary">Uncheck Items</button>
+            </div>
+          </div>
+
+          <div id="class-selector-grid" class="class-selector-grid" role="group" aria-label="Filter by class"></div>
+        </div>
+
+        <div id="class-table-container" class="table-surface"></div>
+      </section>
+    </main>
+
+    <div id="drop-overlay" class="drop-overlay hidden" aria-hidden="true">
+      <div class="drop-overlay-box">
+        <p class="drop-overlay-title">Drop inventory file to parse</p>
+        <p class="drop-overlay-sub">Processed strictly in browser memory — nothing is saved.</p>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,796 @@
+Location	Name	ID	Count	Slots
+Any Slot	Corroded Spiked Club +7	181080	1	11
+Any Slot-Slot1	Empty	0	0	0
+Any Slot-Slot7	Empty	0	0	0
+Any Slot-Slot8	Empty	0	0	0
+Any Slot-Slot9	Empty	0	0	0
+Any Slot-Slot10	Empty	0	0	0
+Ear	Thunderforged Earring +4	14568	1	11
+Ear-Slot7	Diamondine Earring (Exaltation)	10165	1	11
+Ear-Slot8	Thunderforged Earring (Exaltation)	14568	1	11
+Ear-Slot9	Fishbone Earring (Exaltation)	10313	1	11
+Ear-Slot10	Empty	0	0	0
+Head	Lustrous Russet Helm +3	4831	1	11
+Head-Slot2	Empty	0	0	0
+Head-Slot7	Empty	0	0	0
+Head-Slot8	Empty	0	0	0
+Head-Slot9	Empty	0	0	0
+Face	Triumphant Mask +6	1539	1	11
+Face-Slot1	Empty	0	0	0
+Face-Slot7	Polished Mithril Mask (Exaltation)	4505	1	11
+Face-Slot8	Empty	0	0	0
+Face-Slot9	Empty	0	0	0
+Face-Slot10	Empty	0	0	0
+Ear	Earring of Bashing +5	1538	1	11
+Ear-Slot7	Diamondine Earring (Exaltation)	10165	1	11
+Ear-Slot8	Empty	0	0	0
+Ear-Slot9	Empty	0	0	0
+Ear-Slot10	Empty	0	0	0
+Neck	Talisman of Kejaar Kerrath +5	177931	1	11
+Neck-Slot1	Empty	0	0	0
+Neck-Slot7	White Gold Necklace (Exaltation)	10147	1	11
+Neck-Slot8	Empty	0	0	0
+Neck-Slot9	Empty	0	0	0
+Neck-Slot10	Empty	0	0	0
+Shoulders	Pauldrons of Power +5	1542	1	11
+Shoulders-Slot7	Empty	0	0	0
+Shoulders-Slot8	Empty	0	0	0
+Shoulders-Slot9	Empty	0	0	0
+Shoulders-Slot10	Empty	0	0	0
+Arms	Layered Guards +6	181044	1	11
+Arms-Slot1	Empty	0	0	0
+Arms-Slot7	Azure Sleeves (Exaltation)	1361	1	11
+Arms-Slot8	Empty	0	0	0
+Arms-Slot9	Empty	0	0	0
+Arms-Slot10	Empty	0	0	0
+Back	Dark Cloak of the Sky +4	27731	1	11
+Back-Slot7	White Dragonscale Cloak (Exaltation)	11603	1	11
+Back-Slot8	Dark Cloak of the Sky (Exaltation)	27731	1	11
+Back-Slot9	Empty	0	0	0
+Back-Slot10	Empty	0	0	0
+Wrist	Lustrous Russet Bracer +5	4834	1	11
+Wrist-Slot2	Empty	0	0	0
+Wrist-Slot7	Runed Mithril Bracer (Exaltation)	4406	1	11
+Wrist-Slot8	Empty	0	0	0
+Wrist-Slot9	Empty	0	0	0
+Wrist-Slot10	Empty	0	0	0
+Wrist	Hotof's Bracer +6	1541	1	11
+Wrist-Slot2	Empty	0	0	0
+Wrist-Slot7	Serpentine Bracer (Exaltation)	10148	1	11
+Wrist-Slot8	Empty	0	0	0
+Wrist-Slot9	Empty	0	0	0
+Wrist-Slot10	Empty	0	0	0
+Range	Windstriker +10	11696	1	11
+Range-Slot2	Empty	0	0	0
+Range-Slot7	Idol of the Underking (Exaltation)	14762	1	11
+Range-Slot8	Empty	0	0	0
+Range-Slot9	Empty	0	0	0
+Range-Slot10	Windstriker (Exaltation)	11696	1	11
+Hands	Slime Blood of Cazic-Thule +10	20655	1	11
+Hands-Slot2	Empty	0	0	0
+Hands-Slot7	Empty	0	0	0
+Hands-Slot8	Empty	0	0	0
+Hands-Slot9	Empty	0	0	0
+Hands-Slot10	Empty	0	0	0
+Primary	Blood's Unity +10	181103	1	11
+Primary-Slot1	Empty	0	0	0
+Primary-Slot7	Idol of the Underking (Exaltation)	14762	1	11
+Primary-Slot8	Golem Metal Wand (Exaltation)	14313	1	11
+Primary-Slot9	Empty	0	0	0
+Primary-Slot10	Fluxbladed Axe (Exaltation)	5523	1	11
+Secondary	Arydryidriyorn +10	27732	1	11
+Secondary-Slot2	Empty	0	0	0
+Secondary-Slot7	Idol of the Underking (Exaltation)	14762	1	11
+Secondary-Slot8	Golem Metal Wand (Exaltation)	14313	1	11
+Secondary-Slot9	Empty	0	0	0
+Secondary-Slot10	Scimitar of the Mistwalker (Exaltation)	11604	1	11
+Fingers	Handmaiden's Ring +4	181054	1	11
+Fingers-Slot7	Empty	0	0	0
+Fingers-Slot8	Empty	0	0	0
+Fingers-Slot9	Empty	0	0	0
+Fingers-Slot10	Empty	0	0	0
+Fingers	Engineer's Ring +6	1545	1	11
+Fingers-Slot7	Moonstone Ring (Exaltation)	10150	1	11
+Fingers-Slot8	Empty	0	0	0
+Fingers-Slot9	Mistmoore Heirloom Ring (Exaltation)	177938	1	11
+Fingers-Slot10	Empty	0	0	0
+Chest	Lustrous Russet Breastplate +5	4832	1	11
+Chest-Slot2	Empty	0	0	0
+Chest-Slot7	Vagrant's Tunic (Exaltation)	177808	1	11
+Chest-Slot8	Empty	0	0	0
+Chest-Slot9	Empty	0	0	0
+Chest-Slot10	Empty	0	0	0
+Legs	Lustrous Russet Greaves +4	4836	1	11
+Legs-Slot2	Empty	0	0	0
+Legs-Slot7	Empty	0	0	0
+Legs-Slot8	Empty	0	0	0
+Legs-Slot9	Empty	0	0	0
+Legs-Slot10	Empty	0	0	0
+Feet	Thorny Vine Boots +3	4897	1	11
+Feet-Slot2	Empty	0	0	0
+Feet-Slot7	Golden Efreeti Boots (Exaltation)	4407	1	11
+Feet-Slot8	Empty	0	0	0
+Feet-Slot9	Empty	0	0	0
+Waist	Runed Bolster Belt +10	11601	1	11
+Waist-Slot7	Cryosilk Sash (Exaltation)	1217	1	11
+Waist-Slot8	Empty	0	0	0
+Waist-Slot9	Empty	0	0	0
+Waist-Slot10	Empty	0	0	0
+Any Slot	Icebelt +6	1543	1	11
+Any Slot-Slot7	Bone-Clasped Girdle (Exaltation)	11666	1	11
+Any Slot-Slot8	Empty	0	0	0
+Any Slot-Slot9	Empty	0	0	0
+Any Slot-Slot10	Empty	0	0	0
+Ammo	Mithril Champion Arrows +7	24488	1	11
+Ammo-Slot7	Empty	0	0	0
+Ammo-Slot8	Empty	0	0	0
+Ammo-Slot9	Empty	0	0	0
+Ammo-Slot10	Empty	0	0	0
+General 1	Treasure Hunter`s Satchel	17702	1	10
+General 1-Slot1	Pod of Water	13044	87	11
+General 1-Slot2	Fresh Fish	13019	66	11
+General 1-Slot3	Fuligan Soulstone of Innoruuk	10092	3	11
+General 1-Slot4	Lion Delight	12221	59	11
+General 1-Slot5	Lockpicks	13010	1	11
+General 1-Slot6	Malachite	10015	20	11
+General 1-Slot7	Empty	0	0	0
+General 1-Slot8	Empty	0	0	0
+General 1-Slot9	Empty	0	0	0
+General 1-Slot10	Chef's Surprise	181087	1	11
+General 2	Treasure Hunter`s Satchel	17702	1	10
+General 2-Slot1	Prayers of Life	11631	1	11
+General 2-Slot2	Prayers of Life	11631	1	11
+General 2-Slot3	Prayers of Life	11631	1	11
+General 2-Slot4	Prayers of Life	11631	1	11
+General 2-Slot5	Prayers of Life	11631	1	11
+General 2-Slot6	Prayers of Life	11631	1	11
+General 2-Slot7	Prayers of Life	11631	1	11
+General 2-Slot8	Fishing Grubs	13106	2	11
+General 2-Slot9	Rabbit Meat	13048	4	11
+General 2-Slot10	Void-Touched Potential	148600	1	11
+General 3	Treasure Hunter`s Satchel	17702	1	10
+General 3-Slot1	Ashweed	14927	1	11
+General 3-Slot2	Empty	0	0	0
+General 3-Slot3	Vegetables	13419	34	11
+General 3-Slot4	Fruit	13046	17	11
+General 3-Slot5	Rile's Sand Coin	12794	1	11
+General 3-Slot6	Void-Touched Potential	148600	1	11
+General 3-Slot7	Eye of Innoruuk +4	20656	1	11
+General 3-Slot7-Slot7	Empty	0	0	0
+General 3-Slot7-Slot8	Eye of Innoruuk (Exaltation)	20656	1	11
+General 3-Slot7-Slot9	Empty	0	0	0
+General 3-Slot7-Slot10	Empty	0	0	0
+General 3-Slot8	Rile's Sand Coin	12794	1	11
+General 3-Slot9	Berries	13045	3	11
+General 3-Slot10	Void-Touched Reincarnation Token	132600	1	11
+General 4	Kavruul`s Mystic Pouch	17701	1	10
+General 4-Slot1	Empty	0	0	0
+General 4-Slot2	Empty	0	0	0
+General 4-Slot3	Empty	0	0	0
+General 4-Slot4	Empty	0	0	0
+General 4-Slot5	Empty	0	0	0
+General 4-Slot6	Empty	0	0	0
+General 4-Slot7	Nektropos Basement Key	181094	1	11
+General 4-Slot8	Nektropos Great Room Key	181092	1	11
+General 4-Slot9	Nektropos Library Key	181091	1	11
+General 4-Slot10	Nektropos Private Chamber Key	181093	1	11
+General 5	Treasure Hunter`s Satchel	17702	1	10
+General 5-Slot1	Empty	0	0	0
+General 5-Slot2	Empty	0	0	0
+General 5-Slot3	Empty	0	0	0
+General 5-Slot4	Empty	0	0	0
+General 5-Slot5	Empty	0	0	0
+General 5-Slot6	Empty	0	0	0
+General 5-Slot7	Empty	0	0	0
+General 5-Slot8	Empty	0	0	0
+General 5-Slot9	Large Sewing Kit	17880	1	8
+General 5-Slot9-Slot1	Empty	0	0	0
+General 5-Slot9-Slot2	Empty	0	0	0
+General 5-Slot9-Slot3	Empty	0	0	0
+General 5-Slot9-Slot4	Empty	0	0	0
+General 5-Slot9-Slot5	Empty	0	0	0
+General 5-Slot9-Slot6	Empty	0	0	0
+General 5-Slot9-Slot7	Empty	0	0	0
+General 5-Slot9-Slot8	Empty	0	0	0
+General 5-Slot10	Feir`Dal Fletching Kit	17128	1	10
+General 5-Slot10-Slot1	Empty	0	0	0
+General 5-Slot10-Slot2	Empty	0	0	0
+General 5-Slot10-Slot3	Empty	0	0	0
+General 5-Slot10-Slot4	Empty	0	0	0
+General 5-Slot10-Slot5	Empty	0	0	0
+General 5-Slot10-Slot6	Empty	0	0	0
+General 5-Slot10-Slot7	Empty	0	0	0
+General 5-Slot10-Slot8	Empty	0	0	0
+General 5-Slot10-Slot9	Empty	0	0	0
+General 5-Slot10-Slot10	Empty	0	0	0
+General 6	Kavruul`s Mystic Pouch	17701	1	10
+General 6-Slot1	Empty	0	0	0
+General 6-Slot2	Empty	0	0	0
+General 6-Slot3	Empty	0	0	0
+General 6-Slot4	Empty	0	0	0
+General 6-Slot5	Bandages	13009	293	11
+General 6-Slot6	Empty	0	0	0
+General 6-Slot7	Skinning Knife	21565	1	11
+General 6-Slot7-Slot1	Empty	0	0	0
+General 6-Slot8	File	12011	1	11
+General 6-Slot9	Mithril Working Knife	24476	1	11
+General 6-Slot10	Smithy Hammer	10489	1	11
+General 7	Kavruul`s Mystic Pouch	17701	1	10
+General 7-Slot1	Empty	0	0	0
+General 7-Slot2	Empty	0	0	0
+General 7-Slot3	Empty	0	0	0
+General 7-Slot4	Empty	0	0	0
+General 7-Slot5	Rickety Fishing Pole	181039	1	11
+General 7-Slot6	Puppet Strings	11643	1	11
+General 7-Slot7	Fishing Bait	13101	20	11
+General 7-Slot8	Water Flask	13006	174	11
+General 7-Slot9	Cyclops Skull	12308	1	11
+General 7-Slot10	Fleeting Quiver	17327	1	6
+General 7-Slot10-Slot1	Empty	0	0	0
+General 7-Slot10-Slot2	Empty	0	0	0
+General 7-Slot10-Slot3	Empty	0	0	0
+General 7-Slot10-Slot4	Empty	0	0	0
+General 7-Slot10-Slot5	Empty	0	0	0
+General 7-Slot10-Slot6	Empty	0	0	0
+General 8	Kavruul`s Mystic Pouch	17701	1	10
+General 8-Slot1	Tiny Dagger	13080	99	11
+General 8-Slot2	Bone Chips	13073	93	11
+General 8-Slot3	Empty	0	0	0
+General 8-Slot4	Empty	0	0	0
+General 8-Slot5	Burning Soul of the Pious	177825	1	11
+General 8-Slot6	Pearl	10024	1	11
+General 8-Slot7	Burning Soul of the Pestilent	177826	1	11
+General 8-Slot8	Holy Steed	77442	1	11
+General 8-Slot9	Empty	0	0	0
+General 8-Slot10	Amulet of the Void +1	27710	1	11
+General 8-Slot10-Slot7	Empty	0	0	0
+General 9	Empty	0	0	0
+General 10	Empty	0	0	0
+General 11	Empty	0	0	0
+General 12	Empty	0	0	0
+Held	Empty	0	0	0
+Bank1	Hand Made Backpack	17969	1	10
+Bank1-Slot1	DawnFire, Morning Star of Light	11648	1	11
+Bank1-Slot1-Slot2	Empty	0	0	0
+Bank1-Slot2	Darkmetal Holy Water Sprinkler	6500	1	11
+Bank1-Slot2-Slot2	Empty	0	0	0
+Bank1-Slot3	Staff of the Earthcrafter +1	11649	1	11
+Bank1-Slot3-Slot2	Empty	0	0	0
+Bank1-Slot3-Slot7	Empty	0	0	0
+Bank1-Slot4	Blight, Hammer of the Scourge +5	11628	1	11
+Bank1-Slot4-Slot2	Empty	0	0	0
+Bank1-Slot4-Slot7	Empty	0	0	0
+Bank1-Slot4-Slot8	Empty	0	0	0
+Bank1-Slot4-Slot9	Empty	0	0	0
+Bank1-Slot4-Slot10	Blight, Hammer of the Scourge (Exaltation)	11628	1	11
+Bank1-Slot5	Theurgist's Star	27718	1	11
+Bank1-Slot5-Slot2	Empty	0	0	0
+Bank1-Slot6	Scimitar of the Mistwalker +3	11604	1	11
+Bank1-Slot6-Slot2	Empty	0	0	0
+Bank1-Slot6-Slot7	Empty	0	0	0
+Bank1-Slot6-Slot8	Empty	0	0	0
+Bank1-Slot6-Slot9	Empty	0	0	0
+Bank1-Slot7	Warhammer of Divine Grace +3	11611	1	11
+Bank1-Slot7-Slot2	Empty	0	0	0
+Bank1-Slot7-Slot7	Empty	0	0	0
+Bank1-Slot7-Slot8	Empty	0	0	0
+Bank1-Slot7-Slot9	Empty	0	0	0
+Bank1-Slot8	Thelvorn, Blade of Light	27709	1	11
+Bank1-Slot8-Slot2	Empty	0	0	0
+Bank1-Slot9	Truvinan	11682	1	11
+Bank1-Slot9-Slot2	Empty	0	0	0
+Bank1-Slot10	Bracelet of the Spirits	27727	1	11
+Bank1-Slot10-Slot1	Empty	0	0	0
+Bank2	Hand Made Backpack	17969	1	10
+Bank2-Slot1	Empty	0	0	0
+Bank2-Slot2	Belt of the Four Winds	11673	1	11
+Bank2-Slot3	Denon's Horn of Disaster +1	27724	1	11
+Bank2-Slot3-Slot7	Empty	0	0	0
+Bank2-Slot4	Blade of Abrogation +4	5430	1	11
+Bank2-Slot4-Slot2	Empty	0	0	0
+Bank2-Slot4-Slot7	Empty	0	0	0
+Bank2-Slot4-Slot8	Empty	0	0	0
+Bank2-Slot4-Slot9	Empty	0	0	0
+Bank2-Slot4-Slot10	Empty	0	0	0
+Bank2-Slot5	Warhammer of the Wind	27729	1	11
+Bank2-Slot5-Slot2	Empty	0	0	0
+Bank2-Slot6	Imbrued Platemail Boots +2	4867	1	11
+Bank2-Slot6-Slot2	Empty	0	0	0
+Bank2-Slot6-Slot7	Empty	0	0	0
+Bank2-Slot6-Slot8	Empty	0	0	0
+Bank2-Slot7	Spiroc Wingblade +4	20679	1	11
+Bank2-Slot7-Slot2	Empty	0	0	0
+Bank2-Slot7-Slot7	Empty	0	0	0
+Bank2-Slot7-Slot8	Spiroc Wingblade (Exaltation)	20679	1	11
+Bank2-Slot7-Slot9	Empty	0	0	0
+Bank2-Slot7-Slot10	Empty	0	0	0
+Bank2-Slot8	Empty	0	0	0
+Bank2-Slot9	Windhowl	177754	1	11
+Bank2-Slot9-Slot2	Empty	0	0	0
+Bank2-Slot10	Spirit Render	177755	1	11
+Bank2-Slot10-Slot2	Empty	0	0	0
+Bank3	Treasure Hunter`s Satchel	17702	1	10
+Bank3-Slot1	Ethereal Mist Greaves	4886	1	11
+Bank3-Slot1-Slot2	Empty	0	0	0
+Bank3-Slot2	Pauldrons of Piety	27717	1	11
+Bank3-Slot3	Midnight Clad Fistwraps +1	177798	1	11
+Bank3-Slot3-Slot1	Empty	0	0	0
+Bank3-Slot3-Slot7	Empty	0	0	0
+Bank3-Slot4	Ethereal Mist Gauntlets +1	4885	1	11
+Bank3-Slot4-Slot2	Empty	0	0	0
+Bank3-Slot4-Slot7	Empty	0	0	0
+Bank3-Slot5	Ethereal Mist Bracers +2	4884	1	11
+Bank3-Slot5-Slot2	Empty	0	0	0
+Bank3-Slot5-Slot7	Empty	0	0	0
+Bank3-Slot5-Slot8	Empty	0	0	0
+Bank3-Slot6	Empty	0	0	0
+Bank3-Slot7	Empty	0	0	0
+Bank3-Slot8	Empty	0	0	0
+Bank3-Slot9	Empty	0	0	0
+Bank3-Slot10	Empty	0	0	0
+Bank4	Kavruul`s Mystic Pouch	17701	1	10
+Bank4-Slot1	Baton of the Sky	27719	1	11
+Bank4-Slot1-Slot2	Empty	0	0	0
+Bank4-Slot2	Staff of Elemental Mastery: Air	11568	1	11
+Bank4-Slot2-Slot2	Empty	0	0	0
+Bank4-Slot3	Staff of the Magister	11650	1	11
+Bank4-Slot3-Slot2	Empty	0	0	0
+Bank4-Slot4	Nargon's Staff	11685	1	11
+Bank4-Slot4-Slot2	Empty	0	0	0
+Bank4-Slot5	Gorgon Head Staff	11689	1	11
+Bank4-Slot5-Slot2	Empty	0	0	0
+Bank4-Slot6	Staff of the Magister	11650	1	11
+Bank4-Slot6-Slot2	Empty	0	0	0
+Bank4-Slot7	Rod of the Protecting Winds	27711	1	11
+Bank4-Slot7-Slot1	Empty	0	0	0
+Bank4-Slot8	Withered Totem of Widdershins	11665	1	11
+Bank4-Slot8-Slot2	Empty	0	0	0
+Bank4-Slot9	Empty	0	0	0
+Bank4-Slot10	Shillelagh	6411	1	11
+Bank4-Slot10-Slot2	Empty	0	0	0
+Bank5	Hand Made Backpack	17969	1	10
+Bank5-Slot1	Cloak of Treason	181051	1	11
+Bank5-Slot2	Empty	0	0	0
+Bank5-Slot3	Shroud of the Sky	177763	1	11
+Bank5-Slot4	Drake-Hide Amice	2708	1	11
+Bank5-Slot5	Nature Walker's Mantle	2705	1	11
+Bank5-Slot6	Earthshaker's Mantle	2714	1	11
+Bank5-Slot7	Griffon Wing Spaulders	2703	1	11
+Bank5-Slot8	Fairy-Hide Mantle	27728	1	11
+Bank5-Slot9	Bloodsoaked Raiment	1279	1	11
+Bank5-Slot10	Back Straps of Mastery	27714	1	11
+Bank5-Slot10-Slot2	Empty	0	0	0
+Bank6	Treasure Hunter`s Satchel	17702	1	10
+Bank6-Slot1	Empty	0	0	0
+Bank6-Slot2	Insidious Gloves +3	1250	1	11
+Bank6-Slot2-Slot2	Empty	0	0	0
+Bank6-Slot2-Slot7	Empty	0	0	0
+Bank6-Slot2-Slot8	Empty	0	0	0
+Bank6-Slot2-Slot9	Empty	0	0	0
+Bank6-Slot3	Midnight Clad Footwraps	177800	1	11
+Bank6-Slot3-Slot1	Empty	0	0	0
+Bank6-Slot4	Leatherfoot Sandals +3	1534	1	11
+Bank6-Slot4-Slot2	Empty	0	0	0
+Bank6-Slot4-Slot7	Empty	0	0	0
+Bank6-Slot4-Slot8	Empty	0	0	0
+Bank6-Slot4-Slot9	Empty	0	0	0
+Bank6-Slot5	Seahorse Scale Cloak	3403	1	11
+Bank6-Slot6	Azarack Skin Wristwraps	177765	1	11
+Bank6-Slot6-Slot2	Empty	0	0	0
+Bank6-Slot7	Empty	0	0	0
+Bank6-Slot8	Empty	0	0	0
+Bank6-Slot9	Empty	0	0	0
+Bank6-Slot10	Empty	0	0	0
+Bank7	Treasure Hunter`s Satchel	17702	1	10
+Bank7-Slot1	Empty	0	0	0
+Bank7-Slot2	Nautilus Shield +3	9404	1	11
+Bank7-Slot2-Slot2	Empty	0	0	0
+Bank7-Slot2-Slot7	Empty	0	0	0
+Bank7-Slot2-Slot8	Empty	0	0	0
+Bank7-Slot2-Slot9	Empty	0	0	0
+Bank7-Slot3	Bracelet of Distortion +1	12803	1	11
+Bank7-Slot3-Slot2	Empty	0	0	0
+Bank7-Slot3-Slot7	Empty	0	0	0
+Bank7-Slot4	Midnight Clad Wristbands +4	177797	1	11
+Bank7-Slot4-Slot1	Empty	0	0	0
+Bank7-Slot4-Slot7	Empty	0	0	0
+Bank7-Slot4-Slot8	Empty	0	0	0
+Bank7-Slot4-Slot9	Empty	0	0	0
+Bank7-Slot4-Slot10	Empty	0	0	0
+Bank7-Slot5	Shiverback-Hide Wristbands +3	1203	1	11
+Bank7-Slot5-Slot2	Empty	0	0	0
+Bank7-Slot5-Slot7	Empty	0	0	0
+Bank7-Slot5-Slot8	Empty	0	0	0
+Bank7-Slot5-Slot9	Empty	0	0	0
+Bank7-Slot6	Blighted Armband +3	1235	1	11
+Bank7-Slot6-Slot2	Empty	0	0	0
+Bank7-Slot6-Slot7	Empty	0	0	0
+Bank7-Slot6-Slot8	Empty	0	0	0
+Bank7-Slot6-Slot9	Empty	0	0	0
+Bank7-Slot7	Golden Sash of Tranquility	11698	1	11
+Bank7-Slot8	Girdle of Faith	2716	1	11
+Bank7-Slot9	Empty	0	0	0
+Bank7-Slot10	Empty	0	0	0
+Bank8	Treasure Hunter`s Satchel	17702	1	10
+Bank8-Slot1	Skycleaver	177756	1	11
+Bank8-Slot1-Slot2	Empty	0	0	0
+Bank8-Slot2	Empty	0	0	0
+Bank8-Slot3	Idol of Forsaken Ideals	181083	1	11
+Bank8-Slot4	Azure Ruby Ring	14551	1	11
+Bank8-Slot5	Thorny Vine Bracer +4	4894	1	11
+Bank8-Slot5-Slot2	Empty	0	0	0
+Bank8-Slot5-Slot7	Empty	0	0	0
+Bank8-Slot5-Slot8	Empty	0	0	0
+Bank8-Slot5-Slot9	Empty	0	0	0
+Bank8-Slot5-Slot10	Empty	0	0	0
+Bank8-Slot6	Empty	0	0	0
+Bank8-Slot7	Empty	0	0	0
+Bank8-Slot8	Empty	0	0	0
+Bank8-Slot9	Empty	0	0	0
+Bank8-Slot10	Wu's Fist of Mastery	27715	1	11
+Bank8-Slot10-Slot2	Empty	0	0	0
+Bank9	Hand Made Backpack	17969	1	10
+Bank9-Slot1	Spiroc Beak Earcuff	177761	1	11
+Bank9-Slot2	Bloody Griffon-Hide Wrist Guard	27712	1	11
+Bank9-Slot2-Slot1	Empty	0	0	0
+Bank9-Slot3	Cloak of Spiroc Feathers	1278	1	11
+Bank9-Slot4	Shield of Prexus +1	9315	1	11
+Bank9-Slot4-Slot2	Empty	0	0	0
+Bank9-Slot4-Slot7	Empty	0	0	0
+Bank9-Slot5	Empty	0	0	0
+Bank9-Slot6	Griffin-Hide Armguards	177762	1	11
+Bank9-Slot6-Slot2	Empty	0	0	0
+Bank9-Slot7	Empty	0	0	0
+Bank9-Slot8	Honeycomb Belt	11684	1	11
+Bank9-Slot9	Empty	0	0	0
+Bank9-Slot10	Sandals of Alacrity	1280	1	11
+Bank9-Slot10-Slot2	Empty	0	0	0
+Bank10	Kavruul`s Mystic Pouch	17701	1	10
+Bank10-Slot1	Cudgel of the Fool	177757	1	11
+Bank10-Slot1-Slot2	Empty	0	0	0
+Bank10-Slot2	Crystal Mask	27702	1	11
+Bank10-Slot2-Slot1	Empty	0	0	0
+Bank10-Slot3	Blood-Drawn Runes	177764	1	11
+Bank10-Slot3-Slot2	Empty	0	0	0
+Bank10-Slot4	Sphinx Hair Cord	1277	1	11
+Bank10-Slot5	White Dragonscale Cloak +1	11603	1	11
+Bank10-Slot5-Slot7	Empty	0	0	0
+Bank10-Slot6	Ring of the Eldest +1	181075	1	11
+Bank10-Slot6-Slot7	Empty	0	0	0
+Bank10-Slot7	Empty	0	0	0
+Bank10-Slot8	Necklace of Whispering Winds	14558	1	11
+Bank10-Slot9	Empty	0	0	0
+Bank10-Slot10	Empty	0	0	0
+Bank11	Light Burlap Sack	17353	1	8
+Bank11-Slot1	Wispy Choker of Vigor	14552	1	11
+Bank11-Slot2	Renard's Belt of Quickness	11676	1	11
+Bank11-Slot3	Shimmering Bracer of Protection	27703	1	11
+Bank11-Slot3-Slot2	Empty	0	0	0
+Bank11-Slot4	Bracelet of Clarification	1274	1	11
+Bank11-Slot4-Slot1	Empty	0	0	0
+Bank11-Slot5	Al`Kabor's Cap of Binding	1271	1	11
+Bank11-Slot5-Slot2	Empty	0	0	0
+Bank11-Slot6	Empty	0	0	0
+Bank11-Slot7	Bone-Clasped Girdle +1	11666	1	11
+Bank11-Slot7-Slot7	Empty	0	0	0
+Bank11-Slot8	Whitened Treant Fists +4	6502	1	11
+Bank11-Slot8-Slot2	Empty	0	0	0
+Bank11-Slot8-Slot7	Empty	0	0	0
+Bank11-Slot8-Slot8	Empty	0	0	0
+Bank11-Slot8-Slot9	Empty	0	0	0
+Bank11-Slot8-Slot10	Empty	0	0	0
+Bank12	Treasure Hunter`s Satchel	17702	1	10
+Bank12-Slot1	Gorgon Feather Quill	13402	1	11
+Bank12-Slot2	Earring of Displacement	14559	1	11
+Bank12-Slot3	Solidate Mithril Ring	11686	1	11
+Bank12-Slot4	Duennan Shielding Ring	11687	1	11
+Bank12-Slot5	Necklace of Resolution	14562	1	11
+Bank12-Slot6	Amulet of the Fae	27723	1	11
+Bank12-Slot7	Molten Coil	177760	1	11
+Bank12-Slot8	Tobrin's Mystical Eyepatch +4	11052	1	11
+Bank12-Slot8-Slot1	Empty	0	0	0
+Bank12-Slot8-Slot7	Empty	0	0	0
+Bank12-Slot8-Slot8	Empty	0	0	0
+Bank12-Slot8-Slot9	Tobrin's Mystical Eyepatch (Exaltation)	11052	1	11
+Bank12-Slot8-Slot10	Empty	0	0	0
+Bank12-Slot9	Empty	0	0	0
+Bank12-Slot10	Shining Metallic Robes +4	1360	1	11
+Bank12-Slot10-Slot2	Empty	0	0	0
+Bank12-Slot10-Slot7	Shining Metallic Robes (Exaltation)	1360	1	11
+Bank12-Slot10-Slot8	Empty	0	0	0
+Bank12-Slot10-Slot9	Empty	0	0	0
+Bank12-Slot10-Slot10	Empty	0	0	0
+Bank13	Hand Made Backpack	17969	1	10
+Bank13-Slot1	Ethereal Mist Vambraces +1	4883	1	11
+Bank13-Slot1-Slot2	Empty	0	0	0
+Bank13-Slot1-Slot7	Empty	0	0	0
+Bank13-Slot2	Ethereal Mist Bracers +1	4884	1	11
+Bank13-Slot2-Slot2	Empty	0	0	0
+Bank13-Slot2-Slot7	Empty	0	0	0
+Bank13-Slot3	Empty	0	0	0
+Bank13-Slot4	Empty	0	0	0
+Bank13-Slot5	Empty	0	0	0
+Bank13-Slot6	Pyrosilk Robe	181073	1	11
+Bank13-Slot6-Slot1	Empty	0	0	0
+Bank13-Slot7	Deepwater Ink	24086	12	11
+Bank13-Slot8	Crystalline Orb +2	10218	1	11
+Bank13-Slot8-Slot7	Empty	0	0	0
+Bank13-Slot9	Mermaid Scale	16542	1	11
+Bank13-Slot10	Wraithstone +3	10298	1	11
+Bank13-Slot10-Slot7	Empty	0	0	0
+Bank13-Slot10-Slot8	Empty	0	0	0
+Bank13-Slot10-Slot9	Empty	0	0	0
+Bank14	Backpack	17005	1	8
+Bank14-Slot1	Empty	0	0	0
+Bank14-Slot2	White Dragon Hide	9240	1	11
+Bank14-Slot3	White Dragon Scales	11602	1	11
+Bank14-Slot4	Red Dragon Scales	11622	1	11
+Bank14-Slot5	Truewind Earring	14563	1	11
+Bank14-Slot6	Plains Pebble	12832	1	11
+Bank14-Slot7	Fleeting Quiver	17327	1	6
+Bank14-Slot7-Slot1	Empty	0	0	0
+Bank14-Slot7-Slot2	Empty	0	0	0
+Bank14-Slot7-Slot3	Empty	0	0	0
+Bank14-Slot7-Slot4	Empty	0	0	0
+Bank14-Slot7-Slot5	Empty	0	0	0
+Bank14-Slot7-Slot6	Empty	0	0	0
+Bank14-Slot8	Vegetables	13419	231	11
+Bank15	Darkwood Trunk	17703	1	10
+Bank15-Slot1	Aegis of the Wind	27716	1	11
+Bank15-Slot1-Slot2	Empty	0	0	0
+Bank15-Slot2	Sash of Ferocity	177759	1	11
+Bank15-Slot3	Leatherfoot Sandals +3	1534	1	11
+Bank15-Slot3-Slot2	Empty	0	0	0
+Bank15-Slot3-Slot7	Empty	0	0	0
+Bank15-Slot3-Slot8	Empty	0	0	0
+Bank15-Slot3-Slot9	Empty	0	0	0
+Bank15-Slot4	Pegasus-Hide Belt	2704	1	11
+Bank15-Slot5	Mask of Song	27720	1	11
+Bank15-Slot5-Slot1	Empty	0	0	0
+Bank15-Slot6	Mask of Empowerment +1	2707	1	11
+Bank15-Slot6-Slot1	Empty	0	0	0
+Bank15-Slot6-Slot7	Empty	0	0	0
+Bank15-Slot7	Ivory Mask	1275	1	11
+Bank15-Slot7-Slot1	Empty	0	0	0
+Bank15-Slot8	Drake-Hide Mask	2706	1	11
+Bank15-Slot8-Slot1	Empty	0	0	0
+Bank15-Slot9	Midnight Clad Headband +3	177801	1	11
+Bank15-Slot9-Slot1	Empty	0	0	0
+Bank15-Slot9-Slot7	Empty	0	0	0
+Bank15-Slot9-Slot8	Empty	0	0	0
+Bank15-Slot9-Slot9	Empty	0	0	0
+Bank15-Slot10	Ton Po's Eye Patch	1281	1	11
+Bank15-Slot10-Slot1	Empty	0	0	0
+Bank16	Backpack	17005	1	8
+Bank16-Slot1	Diaphonous Waistband	177758	1	11
+Bank16-Slot2	Amulet of the Fang	27726	1	11
+Bank16-Slot3	Empty	0	0	0
+Bank16-Slot4	Bracelet of Exertion +3	12805	1	11
+Bank16-Slot4-Slot2	Empty	0	0	0
+Bank16-Slot4-Slot7	Empty	0	0	0
+Bank16-Slot4-Slot8	Empty	0	0	0
+Bank16-Slot4-Slot9	Empty	0	0	0
+Bank16-Slot5	Insidious Halo	1246	1	11
+Bank16-Slot5-Slot2	Empty	0	0	0
+Bank16-Slot6	Empty	0	0	0
+Bank16-Slot7	Fruit	13046	26	11
+Bank16-Slot8	Wind Walker's Mantle	1276	1	11
+Bank17	Empty	0	0	0
+Bank18	Empty	0	0	0
+Bank19	Empty	0	0	0
+Bank20	Empty	0	0	0
+Bank21	Empty	0	0	0
+Bank22	Empty	0	0	0
+Bank23	Empty	0	0	0
+Bank24	Empty	0	0	0
+SharedBank1	Empty	0	0	0
+SharedBank2	Empty	0	0	0
+SharedBank3	Empty	0	0	0
+SharedBank4	Empty	0	0	0
+SharedBank5	Empty	0	0	0
+SharedBank6	Empty	0	0	0
+Hoard 1	Ethereal Emerald	20982	1	11
+Hoard 2	Weight of the Gods +1	2924	1	11
+Hoard 2-Slot7	Empty	0	0	0
+Hoard 3	Bracelet of Quiescence +1	12806	1	11
+Hoard 3-Slot2	Empty	0	0	0
+Hoard 3-Slot7	Empty	0	0	0
+Hoard 4	Shattered Emerald of Corruption	20484	1	11
+Hoard 5	Griffon Talon	20850	1	11
+Hoard 6	Gauntlets of Fiery Might +5	11624	1	11
+Hoard 6-Slot2	Empty	0	0	0
+Hoard 6-Slot7	Empty	0	0	0
+Hoard 6-Slot8	Empty	0	0	0
+Hoard 6-Slot9	Empty	0	0	0
+Hoard 6-Slot10	Empty	0	0	0
+Hoard 7	Unstoppable Girdle +1	181082	1	11
+Hoard 7-Slot7	Empty	0	0	0
+Hoard 8	SoulFire +2	5504	1	11
+Hoard 8-Slot2	Empty	0	0	0
+Hoard 8-Slot7	Empty	0	0	0
+Hoard 8-Slot8	Empty	0	0	0
+Hoard 9	Sunderfury +2	11550	1	11
+Hoard 9-Slot2	Empty	0	0	0
+Hoard 9-Slot7	Empty	0	0	0
+Hoard 9-Slot8	Empty	0	0	0
+Hoard 10	Sergeant's Leather Belt +4	181045	1	11
+Hoard 10-Slot7	Empty	0	0	0
+Hoard 10-Slot8	Empty	0	0	0
+Hoard 10-Slot9	Empty	0	0	0
+Hoard 10-Slot10	Empty	0	0	0
+Hoard 11	Skinner's Belt +5	1537	1	11
+Hoard 11-Slot7	Empty	0	0	0
+Hoard 11-Slot8	Empty	0	0	0
+Hoard 11-Slot9	Empty	0	0	0
+Hoard 11-Slot10	Empty	0	0	0
+Hoard 12	Handmaiden's Earring	181053	1	11
+Hoard 13	Golden Efreeti Gauntlets +1	4345	1	11
+Hoard 13-Slot2	Empty	0	0	0
+Hoard 13-Slot7	Empty	0	0	0
+Hoard 14	Raiment of Thunder	1273	1	11
+Hoard 15	Vermilion Sky Ring +2	27730	1	11
+Hoard 15-Slot7	Empty	0	0	0
+Hoard 15-Slot8	Empty	0	0	0
+Hoard 16	Crystalline Orb	10218	1	11
+Hoard 17	Key of the Swarm	20916	1	11
+Hoard 18	Blood Flecked Obsidian Shard	1072	1	11
+Hoard 19	Prickly Pear	10195	3	11
+Hoard 20	Urticating Hairs	16983	1	11
+Hoard 21	Efreeti War Spear	20831	1	11
+Hoard 21-Slot2	Empty	0	0	0
+Hoard 22	Golden Efreeti Vambraces +1	4343	1	11
+Hoard 22-Slot2	Empty	0	0	0
+Hoard 22-Slot7	Empty	0	0	0
+Hoard 23	Efreeti Mace	20816	1	11
+Hoard 23-Slot2	Empty	0	0	0
+Hoard 24	Gold White Pendant	14557	1	11
+Hoard 25	Efreeti Battle Axe	20983	1	11
+Hoard 25-Slot2	Empty	0	0	0
+Hoard 26	Ethereal Ruby	20737	1	11
+Hoard 27	Runed Wind Amulet	14569	1	11
+Hoard 28	Treant Tear	12801	1	11
+Hoard 29	Mantle of the Songweaver	27721	1	11
+Hoard 30	Augmentor's Mask	1272	1	11
+Hoard 30-Slot1	Empty	0	0	0
+Hoard 31	Golden Efreeti Turban +1	4341	1	11
+Hoard 31-Slot2	Empty	0	0	0
+Hoard 31-Slot7	Empty	0	0	0
+Hoard 32	Golden Chitin Bracer +2	4408	1	11
+Hoard 32-Slot2	Empty	0	0	0
+Hoard 32-Slot7	Empty	0	0	0
+Hoard 32-Slot8	Empty	0	0	0
+Hoard 33	Glowing Necklace	20776	1	11
+Hoard 34	Golden Efreeti Bracers +2	4344	1	11
+Hoard 34-Slot2	Empty	0	0	0
+Hoard 34-Slot7	Empty	0	0	0
+Hoard 34-Slot8	Empty	0	0	0
+Hoard 35	Golden Efreeti Greaves	4346	1	11
+Hoard 35-Slot2	Empty	0	0	0
+Hoard 36	Pulsating Ruby	20787	1	11
+Hoard 37	Soul Leech, Dark Sword of Blood +3	11609	1	11
+Hoard 37-Slot2	Empty	0	0	0
+Hoard 37-Slot7	Empty	0	0	0
+Hoard 37-Slot8	Empty	0	0	0
+Hoard 37-Slot9	Empty	0	0	0
+Hoard 38	Crimson Robe of Alendine +4	11641	1	11
+Hoard 38-Slot2	Empty	0	0	0
+Hoard 38-Slot7	Empty	0	0	0
+Hoard 38-Slot8	Empty	0	0	0
+Hoard 38-Slot9	Empty	0	0	0
+Hoard 38-Slot10	Empty	0	0	0
+
+KeyRing	Name	ID	
+Augmentation	Spiroc Wingblade (Exaltation)	20679
+Augmentation	Green Silken Drape (Exaltation)	1412
+Augmentation	Spear of Harmony (Exaltation)	27725
+Augmentation	Chrysoberyl Talisman (Exaltation)	10146
+Augmentation	Arydryidriyorn (Exaltation)	27732
+Augmentation	Eye of Innoruuk (Exaltation)	20656
+Augmentation	Mempo of Likato (Exaltation)	11560
+Augmentation	Runed Cowl (Exaltation)	10141
+Augmentation	Black Tome with Silver Runes (Exaltation)	13400
+Augmentation	Shining Metallic Robes (Exaltation)	1360
+Augmentation	Embroidered Black Sleeves (Exaltation)	1362
+Augmentation	Shimmering Ruby Stiletto (Exaltation)	5820
+Augmentation	Rokyls Channelling Crystal (Exaltation)	10219
+Augmentation	Bloodmoon (Exaltation)	11558
+Augmentation	Bone-Clasped Girdle (Exaltation)	11666
+Augmentation	Gnoll Hide Lariat (Exaltation)	5317
+Augmentation	Serrated Bone Dirk (Exaltation)	7502
+Augmentation	Gladius (Exaltation)	5307
+Augmentation	Nightshade Wreath (Exaltation)	1408
+Augmentation	Cape of Midnight Mist (Exaltation)	1407
+Augmentation	Black Tome with Silver Runes (Exaltation)	13400
+Augmentation	Refugee Shroud (Exaltation)	177823
+Augmentation	Pugius (Exaltation)	7307
+Augmentation	Squallsurge Shawl (Exaltation)	1905
+Augmentation	Earthshaker (Exaltation)	5667
+Augmentation	Pauldrons of the Blue Sky (Exaltation)	27701
+Augmentation	Guise of the Deceiver (Exaltation)	2469
+Augmentation	Earthshaker (Exaltation)	5667
+Augmentation	Ervaj's Flute of Flight (Exaltation)	27722
+Augmentation	Selo`s Drums of the March (Exaltation)	11626
+Augmentation	Schemer's Guise (Exaltation)	181048
+Augmentation	Djarn's Amethyst Ring (Exaltation)	10366
+Augmentation	Gladius (Exaltation)	5307
+Augmentation	Moonstone Ring (Exaltation)	10150
+Activated	Guise of the Deceived	177948
+Activated	Petamorph Wand: Murderbee	177979
+Activated	Petamorph Wand: Scarecrow	181006
+Equipment	Fluxbladed Axe +4	5523
+Equipment	Orb of Tishan +4	11625
+Equipment	Shield of Rainbow Hues +2	11644
+Equipment	Shield of the Stalwart Seas +5	11552
+Equipment	Diamondine Earring +4	10165
+Equipment	Umbral Platemail Helm +4	4841
+Equipment	Darkbrood Mask +4	1544
+Equipment	Valorium Helmet +4	4851
+Equipment	Checkmate +4	181021
+Equipment	Runed Bolster Belt +4	11601
+Equipment	Gold Plated Koshigatana +7	11630
+Equipment	Valorium Vambraces +4	4853
+Equipment	Garduk +5	11694
+Equipment	Pearlescent Pauldrons +2	11699
+Equipment	Umbral Platemail Vambraces +3	4843
+Equipment	Skull-Shaped Barbute +6	4301
+Equipment	Earthshaker +7	5667
+Equipment	Lustrous Russet Vambraces +5	4833
+Equipment	Umbral Platemail Bracer +4	4844
+Equipment	Pauldrons of the Blue Sky +3	27701
+Equipment	Cloak of Flames +8	11621
+Equipment	Imbrued Platemail Bracer +6	4864
+Equipment	Ball of Everliving Golem +2	20677
+Equipment	Indicolite Vambraces +4	4913
+Equipment	Thorny Vine Helm +4	4891
+Equipment	Ring of Pureblood +5	1540
+Equipment	Valorium Bracers +4	4854
+Equipment	Valorium Gauntlets +3	4855
+Equipment	Khyldorn the Blood Drinker +4	27707
+Equipment	Indicolite Gauntlets +4	4915
+Equipment	Spear of Harmony +5	27725
+Equipment	Espri	11683
+Equipment	Crimson Ring of the Djinni +3	27706
+Equipment	Throwing Boulder +10	8013
+Equipment	Fiery Avenger +7	11050
+Equipment	Valorium Chestplate +4	4852
+Equipment	Umbral Platemail Breastplate +4	4842
+Equipment	Valorium Greaves +3	4856
+Equipment	Valorium Boots +2	4857
+Equipment	Loam Encrusted Robe +7	1644
+Equipment	Short Sword of the Ykesha +4	5500
+Equipment	Thorny Vine Greaves	4896
+Equipment	Crimson Robe of Alendine +4	11641
+Equipment	Torturer's Signature +5	181050
+Equipment	Umbral Platemail Gauntlets +3	4845
+Equipment	Amulet of the Sphinx Eye +1	27705
+Equipment	Gamblers Gambit +6	181047
+Equipment	Lustrous Russet Boots +3	4837
+Equipment	Wellworn Blade +4	181049
+Equipment	Obtenebrate Mithril Guard +1	11678
+Equipment	Adamantite Band +5	10151
+Equipment	McVaxius` Horn of War +4	11607
+Equipment	Selo`s Drums of the March +4	11626
+Equipment	Kelin`s Seven Stringed Lute +4	11573
+Equipment	Djarn's Amethyst Ring +3	10366
+Equipment	Indicolite Bracer +4	4914
+Equipment	Lustrous Russet Gauntlets +5	4835
+Equipment	Ervaj's Flute of Flight +1	27722
+Equipment	Dagas +5	11674
+Equipment	Imbrued Platemail Gauntlets +3	4865
+Equipment	Fine Cloth Raiment	20785
+Equipment	Bone Razor +4	11661
+Equipment	Thornstinger +1	27704
+Equipment	Revultant Whip +5	5522
+Equipment	Thorny Vine Gauntlets +4	4895
+Equipment	Aldryn, Blade of the Ocean +5	27708
+Equipment	Hand of the Maestro +1	20676
+Equipment	Thorny Vine Chestplate +2	4892
+Equipment	Blood Sky Face Plate +3	4322
+Equipment	Rokyls Channelling Crystal +6	10219
+Equipment	Cloak of Scales +5	1546
+Equipment	Imbrued Platemail Greaves +4	4866
+Equipment	Rubicite Breastplate +4	4164
+Equipment	Ethereal Mist Chestplate +1	4882
+Equipment	Indicolite Breastplate +3	4912
+Equipment	Prismatic Shield +5	9405
+Equipment	Brell's Girdle +7	2742

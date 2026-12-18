@@ -1,0 +1,24 @@
+[
+  { "Class": "Bard", "weapons": ["Singing Short Sword"] },
+  { "Class": "Berserker", "weapons": ["Kerasian Axe of Ire"] },
+  { "Class": "Cleric", "weapons": ["Water Sprinkler of Nem Ankh", "Water Sprinkler of Nem'Ankh"] },
+  { "Class": "Druid", "weapons": ["Nature Walker's Scimitar", "Nature Walkers Scimitar"] },
+  { "Class": "Enchanter", "weapons": ["Staff of the Serpent"] },
+  { "Class": "Magician", "weapons": ["Orb of Mastery"] },
+  { "Class": "Monk", "weapons": ["Celestial Fists"] },
+  { "Class": "Necromancer", "weapons": ["Scythe of the Shadowed Soul"] },
+  { "Class": "Paladin", "weapons": ["Fiery Defender"] },
+  {
+    "Class": "Ranger",
+    "weapons": ["Swiftwind", "Earthcaller"],
+    "partialItems": {
+      "swiftwind": ["Fleshbound Tome", "Jade Reaver", "Pulsing Green Stone"],
+      "earthcaller": ["Swirling Sphere of Color", "Soulbound Hammer", "Shattered Emerald of Corruption"]
+    }
+  },
+  { "Class": "Rogue", "weapons": ["Ragebringer"] },
+  { "Class": "Shadow Knight", "weapons": ["Innoruuk's Curse"] },
+  { "Class": "Shaman", "weapons": ["Spear of Fate"] },
+  { "Class": "Warrior", "weapons": ["Jagged Blade of War", "Blade of Strategy", "Blade of Tactics"] },
+  { "Class": "Wizard", "weapons": ["Staff of the Four"] }
+]
